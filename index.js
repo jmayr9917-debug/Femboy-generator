@@ -1,3 +1,4 @@
+console.log("There’s a 99% chance you’ll become a femboy here.")
 document.getElementById("Button").addEventListener("click", () => {
   // Code to execute when the button is clicked
   const wahrscheinlichkeitFuerEins = 0.99; // 99 % Chance auf eine 1
