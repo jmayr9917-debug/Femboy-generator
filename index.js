@@ -6,12 +6,12 @@ document.getElementById("Button").addEventListener("click", () => {
 
   if (number === 1) {
     alert("You gona be a Femboy");
-    console.log("Zahl eins wurde Generiert");
+    console.log("Zahl eins wurde generiert");
   }
 
   if (number === 2) {
     alert("You won't be a Femboy");
-    console.log("Zahl zwei wurde Generiert");
+    console.log("Zahl zwei wurde generiert");
     console.log("Don't listen to me, become a femboy.");
   }
 });
